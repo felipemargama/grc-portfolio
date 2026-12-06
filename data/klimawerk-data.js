@@ -14,13 +14,13 @@ window.GRC_DATA = {
     languages: "Portuguese (Native) · English (C1, Business Fluent) · Spanish (B1) · German (A2, active daily progression)",
     email: "felipemargama@gmail.com",
     linkedin: "https://www.linkedin.com/in/felipemgama/",
-    portfolioNote: "Transparency Note: KlimaWerk Süd GmbH and its captive financing subsidiary KlimaWerk Finance GmbH are illustrative German Mittelstand entities constructed as an audit workpaper demonstration. All operational controls, test procedures, and practitioner notes reflect my real methodologies at Lotta Capital and Vulp Air without disclosing proprietary employer data. References to German statutory frameworks (MaRisk, KWG, FISG, LkSG, HinSchG, IDW PS 980–983) represent conceptual regulatory mapping built on hands-on execution of international ISO, COSO/SOX-aligned, and BPMN standards.",
-    summary: "Economist (IBMEC) and Senior GRC Analyst with four years across Private Equity buy-side diligence (Lotta Capital), post-acquisition Investor Relations, and greenfield GRC architecture (Vulp Air). Designed and operated a nine-pillar Governance, Risk, and Compliance program covering ISO 31000 risk assessment, ISO 37001/37002 ethics and investigations, BPMN 2.0 internal controls, ESG/GHG emissions tracking, ISO 27001/LGPD privacy governance, AI controls, and internal audit initiation. Preparing for the Certified Internal Auditor (CIA) designation and relocating permanently to Germany with EU citizenship.",
+    portfolioNote: "Transparency Note: KlimaWerk Süd GmbH and its captive financing subsidiary KlimaWerk Finance GmbH are illustrative German Mittelstand entities constructed as an audit workpaper demonstration. All operational controls, test procedures, and practitioner notes reflect my real methodologies across Private Equity due diligence and an acquired industrial Cooling-as-a-Service (CaaS) company without disclosing proprietary employer data. References to German statutory frameworks (MaRisk, KWG, FISG, LkSG, HinSchG, IDW PS 980–983) represent conceptual regulatory mapping built on hands-on execution of international ISO, COSO/SOX-aligned, and BPMN standards.",
+    summary: "Economist (IBMEC) and Senior GRC Analyst with four years across Private Equity buy-side diligence, post-acquisition Investor Relations, and greenfield GRC architecture in a PE-backed Cooling-as-a-Service (CaaS) company. Designed and operated a nine-pillar Governance, Risk, and Compliance program covering ISO 31000 risk assessment, ISO 37001/37002 ethics and investigations, BPMN 2.0 internal controls, ESG/GHG emissions tracking, ISO 27001/LGPD privacy governance, AI controls, and internal audit initiation. Preparing for the Certified Internal Auditor (CIA) designation and relocating permanently to Germany with EU citizenship.",
     trackRecord: [
       {
         period: "Jul 2024 – Dec 2026",
         role: "Senior GRC Analyst (Technical Lead)",
-        org: "Vulp Air (formerly Colortel — Lotta Capital portfolio company)",
+        org: "Industrial Cooling-as-a-Service (CaaS) Company (PE Portfolio)",
         location: "Brazil (Remote / Scheduled mandate end Dec 2026)",
         highlights: [
           "Architected and led a 9-pillar GRC operating model from scratch: Corporate Governance, Enterprise Risk (ISO 31000/31010), Compliance & Investigations (ISO 37001/37002/37301), ESG & Third-Party RFIs (ISO 14001/45001, GRI/SASB, GWP/GHG), Process IKS (BPMN 2.0, ISO 9001, SOX-aligned controls), Strategic PMO, AI Governance, Information Security & Privacy (ISO 27001, LGPD/GDPR, SoD), and Internal Audit initiation.",
@@ -31,10 +31,10 @@ window.GRC_DATA = {
       {
         period: "Nov 2023 – Jul 2024",
         role: "Senior Investor Relations Analyst (Post-Acquisition Transition)",
-        org: "Vulp Air (formerly Colortel)",
+        org: "Industrial Cooling-as-a-Service (CaaS) Company (PE Portfolio)",
         location: "Brazil",
         highlights: [
-          "Executed the 100-day post-acquisition stabilization plan following Lotta Capital's buyout, coordinating legal, financial, and operational workstreams.",
+          "Executed the 100-day post-acquisition stabilization plan following the Search Fund buyout, coordinating legal, financial, and operational workstreams.",
           "Built the Red/Yellow Flag remediation tracker to resolve pre-closing tax, labor, and administrative liabilities with auditable closure evidence.",
           "Produced monthly financial KPI packs, cash-flow variance tracking, and formal reporting packages for the Board of Directors and equity sponsors."
         ]
@@ -42,10 +42,10 @@ window.GRC_DATA = {
       {
         period: "Feb 2022 – Nov 2023",
         role: "Private Equity Analyst",
-        org: "Lotta Capital (Search Fund / Private Equity)",
+        org: "Mid-Market Search Fund / Private Equity",
         location: "Brazil",
         highlights: [
-          "Supported buy-side execution for the acquisition of Colortel (now Vulp Air), covering deal sourcing, three-statement financial modeling (P&L, Cash Flow, Balance Sheet), and valuation.",
+          "Supported buy-side execution for the acquisition of a commercial HVAC / Cooling-as-a-Service (CaaS) operator, covering deal sourcing, three-statement financial modeling (P&L, Cash Flow, Balance Sheet), and valuation.",
           "Coordinated multidisciplinary due diligence across Legal, Accounting, and Technology workstreams to quantify contingent liabilities and working-capital adjustments.",
           "Compiled KYC, corporate-structure, and Ultimate Beneficial Owner (UBO) compliance dossiers required by international banking counterparties."
         ]
@@ -141,7 +141,7 @@ window.GRC_DATA = {
       regulations: ["FISG", "AktG §91(2)", "IDW PS 980", "MaRisk AT 4.4.2"],
       maturity: 3,
       summary: "Formalized Advisory Board (Beirat) charter, documented Delegation of Authority (DoA), and clear separation between commercial management, 2LoD compliance oversight, and 3LoD assurance.",
-      felipeAnchor: "Built post-acquisition governance charters, Board packs, and approval thresholds at Vulp Air under Lotta Capital ownership."
+      felipeAnchor: "Built post-acquisition governance charters, Board packs, and approval thresholds in a PE-backed Cooling-as-a-Service (CaaS) company."
     },
     {
       id: 2,
@@ -161,7 +161,7 @@ window.GRC_DATA = {
       regulations: ["HinSchG", "ISO 37002", "IDW PS 980", "AMLR", "GwG"],
       maturity: 3,
       summary: "Encrypted whistleblowing intake with 7-day statutory triage, forensic P2P analytics against invoice splitting and ghost vendors, and B2B lessee KYC/UBO verification.",
-      felipeAnchor: "Operated ISO 37001/37002 whistleblowing investigations, ran financial-statement and UBO diligence at Lotta Capital, and applies quantitative forensic review."
+      felipeAnchor: "Operated ISO 37001/37002 whistleblowing investigations, ran financial-statement and UBO diligence in Private Equity, and applies quantitative forensic review."
     },
     {
       id: 4,
@@ -171,7 +171,7 @@ window.GRC_DATA = {
       regulations: ["EU F-Gas (2024/573)", "CSRD", "LkSG", "ISO 14001"],
       maturity: 2,
       summary: "Refrigerant leakage mass-balance reconciliation (GWP/CO2e), Tier-1 supplier ESG screening, and audit-ready environmental data pipelines for CSRD readiness.",
-      felipeAnchor: "Managed ESG/GRI/SASB client RFIs, ISO 14001/45001 alignment, and HVAC refrigerant GWP/GHG calculations at Vulp Air."
+      felipeAnchor: "Managed ESG/GRI/SASB client RFIs, ISO 14001/45001 alignment, and HVAC refrigerant GWP/GHG calculations in a Cooling-as-a-Service (CaaS) business."
     },
     {
       id: 5,
@@ -191,7 +191,7 @@ window.GRC_DATA = {
       regulations: ["PE Governance", "FISG", "ISO 31000"],
       maturity: 4,
       summary: "Centralized 100-day and 18-month due-diligence remediation tracker linking quarterly scorecards (Rocks) to verifiable closure artifacts.",
-      felipeAnchor: "Directly executed Vulp Air's 100-day post-acquisition plan, Red/Yellow Flag register, and quarterly governance Rocks."
+      felipeAnchor: "Directly executed the 100-day post-acquisition plan, Red/Yellow Flag register, and quarterly governance Rocks."
     },
     {
       id: 7,
@@ -221,7 +221,7 @@ window.GRC_DATA = {
       regulations: ["IIA GIAS 2024", "MaRisk BT 2", "IDW PS 983"],
       maturity: 3,
       summary: "Risk-scored annual audit universe, standardized workpaper sampling methodology, and independent re-testing of management remediation before closure.",
-      felipeAnchor: "Initiated the Internal Audit function at Vulp Air and currently pursuing the CIA (Certified Internal Auditor) credential."
+      felipeAnchor: "Initiated the Internal Audit function in a PE-backed industrial operator and currently pursuing the CIA (Certified Internal Auditor) credential."
     }
   ],
 
@@ -374,7 +374,7 @@ window.GRC_DATA = {
         dueDate: "15 Apr 2027",
         status: "In Progress (70% complete)"
       },
-      specialistCommentary: "Multi-tier GmbH & Co. KG and cross-border SPV chains are where manual checklists break down under quarter-end sales pressure. My buy-side KYC/UBO work for international banks at Lotta Capital showed that the only durable fix is a system hard-stop before asset release, paired with clear escalation rules when ownership exceeds two corporate layers."
+      specialistCommentary: "Multi-tier GmbH & Co. KG and cross-border SPV chains are where manual checklists break down under quarter-end sales pressure. My buy-side KYC/UBO work for international banks in Private Equity showed that the only durable fix is a system hard-stop before asset release, paired with clear escalation rules when ownership exceeds two corporate layers."
     },
     {
       id: "IKS-ESG-01",
@@ -404,7 +404,7 @@ window.GRC_DATA = {
         dueDate: "30 Apr 2027",
         status: "Open — High Priority"
       },
-      specialistCommentary: "Having managed HVAC refrigerant GWP/GHG calculations and ESG client RFIs directly at Vulp Air, I treat environmental data with the exact same audit trail logic as financial inventory. If cylinder purchases do not tie to field service tickets within a tight tolerance, any downstream CSRD or customer Scope 3 disclosure is indefensible."
+      specialistCommentary: "Having managed HVAC refrigerant GWP/GHG calculations and ESG client RFIs directly in a Cooling-as-a-Service (CaaS) business, I treat environmental data with the exact same audit trail logic as financial inventory. If cylinder purchases do not tie to field service tickets within a tight tolerance, any downstream CSRD or customer Scope 3 disclosure is indefensible."
     },
     {
       id: "IKS-PRC-01",
@@ -494,7 +494,7 @@ window.GRC_DATA = {
         dueDate: "30 Jun 2027",
         status: "On Track"
       },
-      specialistCommentary: "This control directly reflects my transition from buy-side due diligence at Lotta Capital to running the 100-day stabilization tracker at Vulp Air. A Red/Yellow Flag register only works when closure requires primary proof rather than verbal confirmation in a management meeting."
+      specialistCommentary: "This control directly reflects my transition from buy-side due diligence in Private Equity to running the 100-day stabilization tracker inside the acquired company. A Red/Yellow Flag register only works when closure requires primary proof rather than verbal confirmation in a management meeting."
     },
     {
       id: "IKS-AI-01",
@@ -593,7 +593,7 @@ window.GRC_DATA = {
       international: "COSO Internal Control & SOX-Aligned Controls",
       german: "Internes Kontrollsystem (IKS) / FISG / IDW PS 982",
       anchor: "Hands-on operational execution; conceptual German statutory mapping",
-      practicalProof: "Designed and tested preventive/detective financial and operational controls across Order-to-Cash, CapEx approvals, and monthly closes at Vulp Air."
+      practicalProof: "Designed and tested preventive/detective financial and operational controls across Order-to-Cash, CapEx approvals, and monthly closes in a PE-backed CaaS company."
     },
     {
       international: "ISO 31000 & ISO 31010 Enterprise Risk Management",
@@ -617,7 +617,7 @@ window.GRC_DATA = {
       international: "KYC / UBO Due Diligence & Financial Statement Forensics",
       german: "Geldwäscheprävention (GwG / EU AMLR) & Forensic Accounting (IDW)",
       anchor: "Hands-on buy-side KYC/financial diligence; conceptual GwG/AMLR alignment",
-      practicalProof: "Compiled corporate-structure and UBO KYC dossiers for international banks at Lotta Capital; strong financial-statement and econometrics foundation (IBMEC)."
+      practicalProof: "Compiled corporate-structure and UBO KYC dossiers for international banks in Private Equity; strong financial-statement and econometrics foundation (IBMEC)."
     },
     {
       international: "GRI / SASB, ISO 14001/45001 & GHG/GWP Emissions Tracking",

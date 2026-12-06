@@ -84,11 +84,11 @@ The interface includes dedicated `@media print` rules so the workpaper can be ex
 - **Work Authorization:** Dual Portuguese–Brazilian citizen (EU Passport). Unrestricted right to work in Germany and across the EU; no visa or *Arbeitserlaubnis* required. Available for relocation starting Jan/Feb 2027.
 - **Languages:** English (C1 / Business Fluent), Portuguese (Native), Spanish (B1), German (A2, active daily study).
 - **Professional Track Record:**
-  - **Senior GRC Analyst**, Vulp Air *(formerly Colortel, Lotta Capital portfolio company)* — `Jul 2024 – Dec 2026`  
+  - **Senior GRC Analyst**, *Industrial Cooling-as-a-Service (CaaS) Company (PE Portfolio)* — `Jul 2024 – Dec 2026`  
     Technical lead structuring 9 GRC pillars across governance, enterprise risk, compliance & whistleblowing, ESG/TPRM, BPMN/IKS controls, AI governance, information security/privacy, and internal audit initiation.
-  - **Senior IR Analyst (Post-Acquisition Transition)**, Vulp Air — `Nov 2023 – Jul 2024`  
+  - **Senior IR Analyst (Post-Acquisition Transition)**, *Industrial Cooling-as-a-Service (CaaS) Company (PE Portfolio)* — `Nov 2023 – Jul 2024`  
     Executed the 100-day post-acquisition plan, administrative regularization, liability remediation, red/yellow-flag tracking, and board reporting.
-  - **Private Equity Analyst**, Lotta Capital *(Search Fund / Private Equity)* — `Feb 2022 – Nov 2023`  
+  - **Private Equity Analyst**, *Mid-Market Search Fund / Private Equity* — `Feb 2022 – Nov 2023`  
     Buy-side M&A execution, financial modeling and valuation, multidisciplinary due diligence (legal, accounting, technical), and international bank KYC compliance.
 - **Education:**
   - **Postgraduate Certificate (MBA, ongoing)** in Compliance & ESG — USP / ESALQ *(Expected: Aug 2027)*

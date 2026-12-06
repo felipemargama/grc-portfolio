@@ -511,11 +511,11 @@ window.GRC_DEEPDIVES = {
   },
 
   sniperBriefs: {
-    "dmg-mori": {
-      slug: "dmg-mori",
+    "captive-finance": {
+      slug: "captive-finance",
       docRef: "MEMO-GRC-2026-CAP",
       badge: "Executive Regulatory Readiness Memo · Captive Equipment Finance & Leasing",
-      targetContext: "DMG MORI Finance — Captive Industrial Machinery Financing & Regulated Leasing Governance Context",
+      targetContext: "Captive Industrial Equipment Finance & Regulated Leasing Governance Context",
       title: "Operationalizing IKS, MaRisk AT 9 Outsourcing & AT 8.1 NPP in International Captive Finance",
       subtitle: "How four years of Private Equity financial modeling, post-merger PMO, and 9-pillar operational GRC translate into structured 2LoD execution alongside a statutory German Compliance function.",
       executiveThesis: "Rapidly scaling international equipment-financing platforms rarely lack statutory awareness — the bottleneck is translating regulatory requirements into auditable English-language process blueprints (Organisationshandbuch / BPMN 2.0), vendor registers, and risk-scored IKS testing across borders. My background combines B.Sc. Economics quantitative rigor and buy-side KYC/valuation diligence with hands-on design of internal controls, third-party risk registers, and post-acquisition governance. While my MaRisk and KWG grounding is conceptual rather than derived from prior BaFin filings, the underlying operational mechanics — materiality risk scoring, New Product Process gates, Segregation of Duties, and structured 2LoD monitoring — match what I have built and operated firsthand.",
@@ -599,11 +599,11 @@ window.GRC_DEEPDIVES = {
       ]
     },
 
-    "rodl": {
-      slug: "rodl",
+    "forensic-advisory": {
+      slug: "forensic-advisory",
       docRef: "MEMO-GRC-2026-FOR",
       badge: "Executive Regulatory Readiness Memo · Forensic Services, HinSchG & IKS Assurance",
-      targetContext: "RÖDL & Partner — Forensic Special Investigations, Whistleblowing & Mittelstand Assurance Context",
+      targetContext: "Mittelstand Forensic Special Investigations, Whistleblowing & IKS Assurance Context",
       title: "Quantitative Ledger Forensics (Zahlenaffinität), HinSchG Triage & Post-Investigation IKS Hardening",
       subtitle: "Combining B.Sc. Economics econometrics, Private Equity financial-statement due diligence, and ISO 37001/37002 investigation workflows for international Mittelstand mandates.",
       executiveThesis: "Effective forensic work in decentralized Mittelstand groups requires two disciplines that rarely sit in the same profile: accounting and statistical fluency to interrogate tens of thousands of ERP journal/AP lines, and procedural discipline under HinSchG, GDPR, and IDW PS 980 so findings withstand legal scrutiny and translate into durable IKS controls. Having executed buy-side financial and UBO due diligence in Private Equity before building and running whistleblowing triage, internal investigations, and BPMN process controls in an acquired industrial company, I bring immediate execution capacity on data-heavy forensic and compliance mandates while advancing toward the CIA designation and B2 German proficiency.",
@@ -687,11 +687,11 @@ window.GRC_DEEPDIVES = {
       ]
     },
 
-    "riverty": {
-      slug: "riverty",
+    "fintech-payments": {
+      slug: "fintech-payments",
       docRef: "MEMO-GRC-2026-FIN",
       badge: "Executive Regulatory Readiness Memo · FinTech, BNPL & AI/AML Product Compliance",
-      targetContext: "Riverty — European FinTech, Buy-Now-Pay-Later (BNPL), Payments & Collections Compliance Context",
+      targetContext: "European FinTech, Buy-Now-Pay-Later (BNPL), Payments & Collections Compliance Context",
       title: "Embedding CCD2, PSD3, AMLR & EU AI Act Guardrails Directly into Product & Underwriting Flows",
       subtitle: "Bridging 1LoD Product/Engineering speed and 2LoD regulatory assurance through automated workflow gates, API governance, and auditable human-in-the-loop controls.",
       executiveThesis: "In high-volume BNPL, payment, and debt-servicing products, manual post-hoc compliance reviews cannot scale — controls have to live inside checkout, onboarding, and scoring APIs without breaking conversion on low-risk transactions. Having built a 9-pillar GRC architecture covering AI & workflow automation governance, ISO 27001/GDPR privacy controls, BPMN 2.0 process gates, and international banking KYC/UBO packages, I operate comfortably with product managers, data teams, and legal counsel in English to turn incoming EU rules (CCD2, PSD3, AMLR, EU AI Act) into concrete system specifications and testable IKS evidence.",
@@ -775,14 +775,14 @@ window.GRC_DEEPDIVES = {
       ]
     },
 
-    "amla": {
-      slug: "amla",
+    "aml-compliance": {
+      slug: "aml-compliance",
       docRef: "MEMO-GRC-2026-AML",
       badge: "Executive Regulatory Readiness Memo · EU AML/CFT Supervision & Financial Crime Risk",
-      targetContext: "AMLA — European Anti-Money Laundering Authority & Single-Rulebook Supervisory Context (Frankfurt)",
+      targetContext: "European AML/CFT Supervision & Single-Rulebook Compliance Context",
       title: "Quantitative Risk Scoring, Cross-Border UBO Unwrapping & Audit-Grade AML/CFT Control Testing",
       subtitle: "Applying Economics econometrics, international banking KYC/UBO diligence, and structured IKS inspection methodology to harmonized EU AMLR supervision.",
-      executiveThesis: "Converging anti-money-laundering supervision across the European Union under the AMLA and the directly applicable EU Anti-Money Laundering Regulation (AMLR) requires analysts who can evaluate both legal corporate structures and quantitative control effectiveness in fluent English. My foundation combines a B.Sc. in Economics (with top marks in Econometrics, Risk Management, and Corporate Structures/UBO Analysis), hands-on compilation of multi-tier KYC/UBO dossiers for international banks in Private Equity, and structured design and testing of whistleblowing, third-party, and internal-control workpapers.",
+      executiveThesis: "Converging anti-money-laundering supervision across the European Union under the directly applicable EU Anti-Money Laundering Regulation (AMLR) requires analysts who can evaluate both legal corporate structures and quantitative control effectiveness in fluent English. My foundation combines a B.Sc. in Economics (with top marks in Econometrics, Risk Management, and Corporate Structures/UBO Analysis), hands-on compilation of multi-tier KYC/UBO dossiers for international banks in Private Equity, and structured design and testing of whistleblowing, third-party, and internal-control workpapers.",
       pillars: [
         {
           code: "EU AMLR",
@@ -812,7 +812,7 @@ window.GRC_DEEPDIVES = {
       ninetyDayPlan: [
         {
           horizon: "Days 1–30 · Supervisory Manual & EU Single-Rulebook Immersion",
-          focus: "Align fully with AMLA supervisory methodology, RTS/guidelines under the EU AML package (AMLR, AMLD6, TFR), and institutional dossier standards.",
+          focus: "Align fully with EU single-rulebook supervisory methodology, RTS/guidelines under the EU AML package (AMLR, AMLD6, TFR), and institutional dossier standards.",
           deliverables: [
             "Structured mapping of CDD, UBO, PEP/sanctions, and outsourcing test procedures to harmonized EU supervisory templates",
             "Ready deployment on cross-border English-language risk assessments and multi-national institutional files"

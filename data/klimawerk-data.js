@@ -9,13 +9,13 @@ window.GRC_DATA = {
   profile: {
     name: "Felipe Martins Gama",
     headline: "Senior GRC Analyst & Economist | IKS, Risk Management, Compliance & Internal Audit",
-    locationStatus: "Relocating to Germany — Available Jan/Feb 2027 (mandate completion Dec 2026; no local Anmeldung yet)",
+    locationStatus: "Available for relocation across Germany — Jan/Feb 2027 (mandate completion Dec 2026)",
     citizenship: "Dual EU / Brazilian Citizen (Portuguese Passport — unrestricted right to work in Germany, no visa or Arbeitserlaubnis required)",
     languages: "Portuguese (Native) · English (C1, Business Fluent) · Spanish (B1) · German (A2, active daily progression)",
     email: "felipemargama@gmail.com",
     linkedin: "https://www.linkedin.com/in/felipemgama/",
     portfolioNote: "Transparency Note: KlimaWerk Süd GmbH and its captive financing subsidiary KlimaWerk Finance GmbH are illustrative German Mittelstand entities constructed as an audit workpaper demonstration. All operational controls, test procedures, and practitioner notes reflect my real methodologies across Private Equity due diligence and an acquired industrial Cooling-as-a-Service (CaaS) company without disclosing proprietary employer data. References to German statutory frameworks (MaRisk, KWG, FISG, LkSG, HinSchG, IDW PS 980–983) represent conceptual regulatory mapping built on hands-on execution of international ISO, COSO/SOX-aligned, and BPMN standards.",
-    summary: "Economist (IBMEC) and Senior GRC Analyst with four years across Private Equity buy-side diligence, post-acquisition Investor Relations, and greenfield GRC architecture in a PE-backed Cooling-as-a-Service (CaaS) company. Designed and operated a nine-pillar Governance, Risk, and Compliance program covering ISO 31000 risk assessment, ISO 37001/37002 ethics and investigations, BPMN 2.0 internal controls, ESG/GHG emissions tracking, ISO 27001/LGPD privacy governance, AI controls, and internal audit initiation. Preparing for the Certified Internal Auditor (CIA) designation and relocating permanently to Germany with EU citizenship.",
+    summary: "Economist (IBMEC) and Senior GRC Analyst with four years across Private Equity buy-side diligence, post-acquisition Investor Relations, and greenfield GRC architecture in a PE-backed Cooling-as-a-Service (CaaS) company. Designed and operated a nine-pillar Governance, Risk, and Compliance program covering ISO 31000 risk assessment, ISO 37001/37002 ethics and investigations, BPMN 2.0 internal controls, ESG/GHG emissions tracking, ISO 27001/LGPD privacy governance, AI controls, and internal audit initiation. Preparing for the Certified Internal Auditor (CIA) designation and available for relocation across Germany with EU citizenship.",
     trackRecord: [
       {
         period: "Jul 2024 – Dec 2026",

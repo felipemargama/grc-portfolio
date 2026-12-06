@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Felipe Martins Gama — Executive GRC &amp; IKS Audit Workpaper</title>
+  <meta name="description" content="Interactive Governance, Risk &amp; Compliance (GRC) and Internal Control System (IKS) audit workpaper portfolio by Felipe Martins Gama — EU Citizen, Private Equity &amp; Operational GRC background mapped to German and European regulatory frameworks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to workpaper content</a>
+
+  <!-- STICKY UTILITY MASTHEAD -->
+  <header class="masthead" role="banner">
+    <div class="container masthead-inner">
+      <a href="#top" class="brand" aria-label="Felipe Martins Gama — Top of workpaper">
+        <span class="brand-monogram" aria-hidden="true">FMG</span>
+        <span class="brand-text">
+          <span class="brand-name" id="navCandidateName">Felipe Martins Gama</span>
+          <span class="brand-sub">GRC · Internal Controls (IKS) · Audit Workpaper</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Workpaper sections">
+        <a href="#snapshot">Engagement</a>
+        <a href="#risk-heatmap">Risk Matrix</a>
+        <a href="#rcm-section">IKS Register</a>
+        <a href="#annexes">Annexes</a>
+        <a href="#de-bridge">DE / EU Bridge</a>
+        <a href="#track-record">Track Record</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <a id="navLinkedinLink" href="https://www.linkedin.com/in/felipemgama/" target="_blank" rel="noopener noreferrer" class="action-link">LinkedIn</a>
+        <a id="navEmailLink" href="mailto:felipemargama@gmail.com" class="action-link">Email</a>
+        <button type="button" id="printWorkpaperBtn" class="btn-print" title="Print or save this workpaper as PDF">Print Workpaper</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="top"></div>
+
+    <!-- RUNTIME FALLBACK BANNER (HIDDEN WHEN DATA LOADS) -->
+    <div id="dataErrorBanner" class="container" hidden></div>
+
+    <!-- 00. DOSSIER HEADER & CANDIDATE IDENTITY SHEET -->
+    <section class="dossier-section" aria-labelledby="candidateName">
+      <div class="container">
+        <article class="sheet sheet-dossier">
+          <div class="doc-control-bar" aria-label="Document control metadata">
+            <div class="doc-meta-cell">
+              <span class="meta-label">Document Ref</span>
+              <span class="meta-value mono">WP-KWS-2026-IKS</span>
+            </div>
+            <div class="doc-meta-cell">
+              <span class="meta-label">Classification</span>
+              <span class="meta-value mono">Illustrative Portfolio Workpaper</span>
+            </div>
+            <div class="doc-meta-cell">
+              <span class="meta-label">Scope</span>
+              <span class="meta-value mono">9-Pillar IKS · EU / DE Compliance</span>
+            </div>
+            <div class="doc-meta-cell">
+              <span class="meta-label">Review Period</span>
+              <span class="meta-value mono" id="dossierAuditPeriod">—</span>
+            </div>
+          </div>
+
+          <div class="dossier-body">
+            <div class="dossier-identity">
+              <div class="dossier-kicker">Prepared &amp; Reviewed by</div>
+              <h1 id="candidateName">Felipe Martins Gama</h1>
+              <p class="candidate-headline" id="candidateHeadline"></p>
+              <p class="candidate-summary" id="candidateSummary"></p>
+            </div>
+
+            <dl class="credential-ledger" aria-label="Candidate credentials and contact details">
+              <div class="credential-row">
+                <dt>Citizenship</dt>
+                <dd id="candidateCitizenship"></dd>
+              </div>
+              <div class="credential-row">
+                <dt>Availability</dt>
+                <dd id="candidateLocation"></dd>
+              </div>
+              <div class="credential-row">
+                <dt>Languages</dt>
+                <dd id="candidateLanguages"></dd>
+              </div>
+              <div class="credential-row">
+                <dt>Direct Contact</dt>
+                <dd id="candidateContact"></dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="transparency-notice" aria-label="Methodology and compliance transparency note">
+            <div class="transparency-label">Transparency &amp; Scope Distinction</div>
+            <p id="portfolioNote"></p>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- 01. KLIMAWERK SÜD EXECUTIVE ENGAGEMENT SNAPSHOT -->
+    <section id="snapshot" class="workpaper-section" aria-labelledby="snapshotHeading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-index mono">SECTION 01 · ENGAGEMENT SNAPSHOT</div>
+          <h2 id="snapshotHeading">Illustrative Entity Profile &amp; Governance Architecture</h2>
+          <p class="section-subtitle" id="companyScopeNote"></p>
+        </header>
+
+        <div class="snapshot-grid">
+          <!-- Entity Specification Ledger -->
+          <article class="sheet">
+            <div class="sheet-head">
+              <h3 class="sheet-title" id="companyNameTitle">Entity Specification</h3>
+              <span class="sheet-tag mono" id="companyLegalTag">Mittelstand Entity</span>
+            </div>
+            <table class="ledger-table" aria-label="Entity profile details">
+              <tbody id="companySpecBody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </article>
+
+          <!-- Key Metrics & 3 Lines of Defense -->
+          <div class="snapshot-right">
+            <article class="sheet">
+              <div class="sheet-head">
+                <h3 class="sheet-title">Key Financial &amp; Operational Indicators</h3>
+                <span class="sheet-tag mono">Post-Acquisition Baseline</span>
+              </div>
+              <div class="metrics-grid" id="companyMetricsGrid">
+                <!-- Populated by app.js -->
+              </div>
+            </article>
+
+            <article class="sheet">
+              <div class="sheet-head">
+                <h3 class="sheet-title">Three Lines of Defense (3LoD) Assessment</h3>
+                <span class="sheet-tag mono">Governance Structure</span>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table compact-table" aria-label="Three Lines of Defense status">
+                  <thead>
+                    <tr>
+                      <th>Line</th>
+                      <th>Mandate &amp; Function</th>
+                      <th>Designated Owner</th>
+                      <th>Maturity Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="threeLinesBody">
+                    <!-- Populated by app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 9-PILLAR MATURITY & INTERACTIVE FILTER STRIP -->
+        <article class="sheet pillar-sheet">
+          <div class="sheet-head sheet-head-split">
+            <div>
+              <h3 class="sheet-title">9-Pillar Operational GRC Maturity &amp; Scope Register</h3>
+              <p class="sheet-note">Select a pillar to inspect its German regulatory scope, operational anchor, and filter the IKS Control Matrix below.</p>
+            </div>
+            <button type="button" id="clearPillarBtn" class="btn-subtle" hidden>Show All 9 Pillars</button>
+          </div>
+
+          <div class="pillar-strip" id="pillarStrip" role="list" aria-label="9 GRC Pillars">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="pillar-brief" id="pillarBrief" aria-live="polite" hidden>
+            <!-- Populated by app.js when a pillar is selected -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02. INTERACTIVE 5x5 RISK HEATMAP & AUDIT OUTCOMES -->
+    <section id="risk-heatmap" class="workpaper-section" aria-labelledby="heatmapHeading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-index mono">SECTION 02 · QUANTITATIVE RISK MATRIX</div>
+          <h2 id="heatmapHeading">5×5 Risk Assessment &amp; Control Mitigation Profile</h2>
+          <p class="section-subtitle">Toggle between Inherent (gross) and Residual (net post-control) risk ratings across all tested IKS controls. Select any populated cell to isolate those controls in the Register below.</p>
+        </header>
+
+        <div class="heatmap-layout">
+          <!-- Interactive 5x5 Heatmap Sheet -->
+          <article class="sheet heatmap-sheet">
+            <div class="heatmap-toolbar">
+              <div class="segmented-control" role="group" aria-label="Risk rating mode">
+                <button type="button" class="seg-btn active" data-risk-mode="inherent" aria-pressed="true">Inherent Risk (Gross)</button>
+                <button type="button" class="seg-btn" data-risk-mode="residual" aria-pressed="false">Residual Risk (Net)</button>
+              </div>
+              <div class="heatmap-actions">
+                <span class="active-cell-indicator mono" id="heatmapSelectionLabel" hidden></span>
+                <button type="button" id="resetHeatmapBtn" class="btn-subtle" hidden>Reset Cell Filter</button>
+              </div>
+            </div>
+
+            <div class="risk-delta-strip" id="riskDeltaStrip" aria-live="polite">
+              <!-- Populated by app.js: avg inherent, avg residual, net reduction, high/critical count -->
+            </div>
+
+            <div class="heatmap-frame">
+              <div class="heatmap-y-axis" aria-hidden="true">
+                <span>Likelihood</span>
+              </div>
+              <div class="heatmap-matrix-wrap">
+                <div class="heatmap-grid" id="heatmapGrid" role="grid" aria-label="5 by 5 Risk Matrix">
+                  <!-- Populated by app.js -->
+                </div>
+                <div class="heatmap-x-axis" aria-hidden="true">
+                  <span>Impact Severity (1 = Minor · 5 = Severe)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="heatmap-legend" aria-label="Risk score severity bands">
+              <span class="legend-item"><span class="legend-swatch sev-low"></span>Low (1–5)</span>
+              <span class="legend-item"><span class="legend-swatch sev-medium"></span>Moderate (6–10)</span>
+              <span class="legend-item"><span class="legend-swatch sev-high"></span>High (12–15)</span>
+              <span class="legend-item"><span class="legend-swatch sev-critical"></span>Critical (16–25)</span>
+            </div>
+          </article>
+
+          <!-- Audit Testing Outcomes & Control Mix -->
+          <aside class="sheet summary-sheet" aria-label="Audit effectiveness summary">
+            <div class="sheet-head">
+              <h3 class="sheet-title">Wirksamkeitsprüfung Summary</h3>
+              <span class="sheet-tag mono" id="totalControlsTag">0 Controls</span>
+            </div>
+
+            <div class="outcome-bar-wrap">
+              <div class="outcome-bar" id="outcomeBar" role="img" aria-label="Distribution of control testing outcomes">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <div class="outcome-stats" id="outcomeStats">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="mix-block">
+              <h4 class="sub-label">Control Mix by Line of Defense</h4>
+              <div class="mix-list" id="lodMixList">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="mix-block">
+              <h4 class="sub-label">Control Mix by Automation</h4>
+              <div class="mix-list" id="automationMixList">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <p class="methodology-footnote">
+              Scoring scale: Likelihood (1–5) × Impact (1–5) = Composite Risk Score (1–25). Controls exhibiting operating deficiencies retain elevated residual exposure until 90-day remediation is verified.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. INTERACTIVE IKS RISK & CONTROL MATRIX (RCM) & WORKPAPER INSPECTOR -->
+    <section id="rcm-section" class="workpaper-section" aria-labelledby="rcmHeading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-index mono">SECTION 03 · IKS RISK &amp; CONTROL MATRIX (RCM)</div>
+          <h2 id="rcmHeading">Control Register &amp; Audit Workpaper Inspector</h2>
+          <p class="section-subtitle">Filter by GRC pillar, European or German regulation, testing outcome, or keyword. Select any control row to inspect the full audit workpaper, evidence tested, remediation tracker, and practitioner commentary.</p>
+        </header>
+
+        <!-- Filter Toolbar -->
+        <div class="sheet filter-toolbar" role="region" aria-label="Control register filters">
+          <div class="filter-controls">
+            <div class="filter-field">
+              <label for="pillarFilter">GRC Pillar</label>
+              <select id="pillarFilter">
+                <option value="all">All 9 Pillars</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="regFilter">Regulation / Standard</label>
+              <select id="regFilter">
+                <option value="all">All Regulations</option>
+              </select>
+            </div>
+
+            <div class="filter-field filter-field-search">
+              <label for="searchFilter">Search Workpapers</label>
+              <input type="search" id="searchFilter" placeholder="ID, process, MaRisk, owner, finding..." autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="filter-bottom-row">
+            <div class="result-filter-group" id="resultFilterGroup" role="group" aria-label="Filter by test result">
+              <button type="button" class="pill-filter active" data-result="all" aria-pressed="true">All Results</button>
+              <button type="button" class="pill-filter" data-result="Effective" aria-pressed="false">Effective</button>
+              <button type="button" class="pill-filter" data-result="Deficiency Found" aria-pressed="false">Deficiency Found</button>
+              <button type="button" class="pill-filter" data-result="Remediation In Progress" aria-pressed="false">Remediation In Progress</button>
+            </div>
+
+            <div class="filter-status">
+              <span class="mono" id="rcmCountLabel">Showing 0 of 0 controls</span>
+              <button type="button" id="resetAllFiltersBtn" class="btn-subtle" hidden>Reset All Filters</button>
+            </div>
+          </div>
+
+          <div class="active-chips" id="activeFilterChips" aria-live="polite" hidden></div>
+        </div>
+
+        <!-- Master-Detail RCM + Audit Workpaper Workspace -->
+        <div class="rcm-workspace">
+          <!-- Master Table -->
+          <div class="sheet rcm-table-sheet">
+            <div class="table-scroll">
+              <table class="data-table rcm-table" aria-label="IKS Risk and Control Matrix">
+                <thead>
+                  <tr>
+                    <th scope="col">Control ID</th>
+                    <th scope="col">Control &amp; Process Area</th>
+                    <th scope="col">Risk Delta</th>
+                    <th scope="col">Design</th>
+                    <th scope="col">Test Result</th>
+                  </tr>
+                </thead>
+                <tbody id="rcmTableBody">
+                  <!-- Populated by app.js -->
+                </tbody>
+              </table>
+            </div>
+            <div class="empty-state" id="rcmEmptyState" hidden>
+              <p class="empty-title">No controls match the active filter combination.</p>
+              <p class="empty-desc">Clear one or more filters or reset the risk matrix selection to view the full register.</p>
+              <button type="button" id="emptyResetBtn" class="btn-primary-subtle">Reset All Filters</button>
+            </div>
+          </div>
+
+          <!-- Detail Inspector: Audit Workpaper Sheet -->
+          <aside class="sheet workpaper-inspector" id="workpaperInspector" aria-label="Selected control audit workpaper" aria-live="polite">
+            <!-- Populated by app.js -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. OPERATIONAL WORKPAPER ANNEXES -->
+    <section id="annexes" class="workpaper-section" aria-labelledby="annexesHeading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-index mono">SECTION 04 · OPERATIONAL WORKPAPER ANNEXES · REF: WP-KWS-2026-ANX</div>
+          <h2 id="annexesHeading">Applied Audit Annexes &amp; Special Registers</h2>
+          <p class="section-subtitle">Supporting investigative workpapers, MaRisk AT 9 / LkSG third-party register, EU AI Act system inventory, and BPMN target workflows with 100-day post-acquisition flag tracking. Linked control identifiers open directly in the Section 03 Workpaper Inspector.</p>
+        </header>
+
+        <article class="sheet annex-sheet">
+          <div class="annex-tablist" id="annexTablist" role="tablist" aria-label="Operational workpaper annexes">
+            <button type="button" class="annex-tab active" role="tab" id="tab-forensic" aria-controls="panel-annex" aria-selected="true" data-annex-tab="forensic">
+              <span class="annex-tab-code mono">ANNEX A</span>
+              <span class="annex-tab-label">Forensic Case INV-2026-04</span>
+            </button>
+            <button type="button" class="annex-tab" role="tab" id="tab-outsourcing" aria-controls="panel-annex" aria-selected="false" data-annex-tab="outsourcing" tabindex="-1">
+              <span class="annex-tab-code mono">ANNEX B</span>
+              <span class="annex-tab-label">Outsourcing &amp; LkSG Register</span>
+            </button>
+            <button type="button" class="annex-tab" role="tab" id="tab-ai" aria-controls="panel-annex" aria-selected="false" data-annex-tab="ai" tabindex="-1">
+              <span class="annex-tab-code mono">ANNEX C</span>
+              <span class="annex-tab-label">EU AI Act System Inventory</span>
+            </button>
+            <button type="button" class="annex-tab" role="tab" id="tab-ohb" aria-controls="panel-annex" aria-selected="false" data-annex-tab="ohb" tabindex="-1">
+              <span class="annex-tab-code mono">ANNEX D</span>
+              <span class="annex-tab-label">OHB Workflows &amp; 100-Day M&amp;A Tracker</span>
+            </button>
+          </div>
+
+          <div class="annex-panel" id="panel-annex" role="tabpanel" aria-labelledby="tab-forensic" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05. DE / EU TERMINOLOGY BRIDGE -->
+    <section id="de-bridge" class="workpaper-section" aria-labelledby="bridgeHeading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-index mono">SECTION 05 · CROSS-BORDER EQUIVALENCE</div>
+          <h2 id="bridgeHeading">International GRC Practice to German / DACH Terminology Bridge</h2>
+          <p class="section-subtitle">Direct mapping between hands-on operational controls executed across Private Equity and corporate GRC roles and corresponding German corporate governance and supervisory terminology.</p>
+        </header>
+
+        <article class="sheet">
+          <div class="table-scroll">
+            <table class="data-table bridge-table" aria-label="International to German GRC terminology mapping">
+              <thead>
+                <tr>
+                  <th scope="col">International Practice (Hands-On)</th>
+                  <th scope="col">German / DACH Equivalent</th>
+                  <th scope="col">Scope &amp; Readiness Anchor</th>
+                  <th scope="col">Applied Practical Evidence</th>
+                </tr>
+              </thead>
+              <tbody id="deBridgeBody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06. VERIFIED TRACK RECORD & ACADEMIC CREDENTIALS -->
+    <section id="track-record" class="workpaper-section" aria-labelledby="trackHeading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-index mono">SECTION 06 · VERIFIED CREDENTIALS</div>
+          <h2 id="trackHeading">Verified Career Track Record &amp; Academic Background</h2>
+          <p class="section-subtitle">Actual career chronology and academic record of Felipe Martins Gama, separated explicitly from the illustrative KlimaWerk Süd GmbH workpaper above.</p>
+        </header>
+
+        <div class="track-layout">
+          <article class="sheet">
+            <div class="sheet-head">
+              <h3 class="sheet-title">Professional Experience</h3>
+              <span class="sheet-tag mono">Verified Chronology</span>
+            </div>
+            <div class="experience-list" id="trackRecordList">
+              <!-- Populated by app.js -->
+            </div>
+          </article>
+
+          <article class="sheet">
+            <div class="sheet-head">
+              <h3 class="sheet-title">Academic Education</h3>
+              <span class="sheet-tag mono">Economics · Compliance &amp; ESG</span>
+            </div>
+            <div class="education-list" id="educationList">
+              <!-- Populated by app.js -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="workpaper-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand" id="footerCandidateLine">Felipe Martins Gama · Operational GRC &amp; Internal Controls (IKS)</div>
+        <p class="footer-disclaimer" id="footerDisclaimer"></p>
+      </div>
+      <div class="footer-links">
+        <a id="footerEmailLink" href="mailto:felipemargama@gmail.com">felipemargama@gmail.com</a>
+        <a id="footerLinkedinLink" href="https://www.linkedin.com/in/felipemgama/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        <button type="button" id="footerPrintBtn" class="footer-print-link">Print Workpaper</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/klimawerk-data.js"></script>
+  <script src="data/klimawerk-deepdives.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
